@@ -41,6 +41,8 @@ export const mockProjects: Project[] = [
             "/images/projects/check-calo/check-calo-6.webp",
             "/images/projects/check-calo/check-calo-7.webp",
             "/images/projects/check-calo/check-calo-8.webp",
+            "/images/projects/check-calo/check-calo-9.webp",
+            "/images/projects/check-calo/check-calo-10.webp",
         ],
         technologies: ["React Native", "Expo SDK 55", "TypeScript", "Supabase", "React Query", "Zustand", "react-native-unistyles", "Axios", "react-i18next", "MMKV"],
         sort_order: 1,
